@@ -1,3 +1,5 @@
+import { useRouter } from "next/router";
+
 const YEAR = new Date().getFullYear();
 
 const meta = {
@@ -6,7 +8,7 @@ const meta = {
 };
 
 export default {
-  logo: "detc.cc",
+  logo: "Derick Chan Tolchinsky",
   navbar: {
     extraContent: (
       <nav className="topLinks">
@@ -16,10 +18,7 @@ export default {
         <a href="https://github.com/dericko" target="_blank" rel="noreferrer">
           GitHub
         </a>
-        <a href="https://ddj-three.vercel.app/" target="_blank" rel="noreferrer">
-          Tao Translate
-        </a>
-        <a href="/work">Projects</a>
+        <a href="/projects">Projects</a>
         <style jsx>{`
           .topLinks {
             display: flex;
@@ -48,7 +47,13 @@ export default {
       <style>{`.nextra-search { order: 1; }`}</style>
     </>
   ),
-  useNextSeoProps: () => ({ titleTemplate: `%s | ${meta.title}` }),
+  useNextSeoProps: () => {
+    const { route } = useRouter();
+    if (route === "/") {
+      return { title: meta.title, titleTemplate: "%s" };
+    }
+    return { titleTemplate: `%s | ${meta.title}` };
+  },
   footer: {
     component: (
       <footer>

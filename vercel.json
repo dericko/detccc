@@ -9,6 +9,16 @@
       "source": "/resume.pdf",
       "destination": "https://s3.amazonaws.com/detc.cc/resume.pdf",
       "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/work/:path*",
+      "destination": "/projects/:path*",
+      "permanent": true
     }
   ]
 }
