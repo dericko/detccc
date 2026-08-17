@@ -12,7 +12,7 @@
     },
     {
       "source": "/work",
-      "destination": "/projects",
+      "destination": "/projects/daodejing",
       "permanent": true
     },
     {

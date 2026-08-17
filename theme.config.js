@@ -18,7 +18,7 @@ export default {
         <a href="https://github.com/dericko" target="_blank" rel="noreferrer">
           GitHub
         </a>
-        <a href="/projects">Projects</a>
+        <a href="/projects/daodejing">Projects</a>
         <style jsx>{`
           .topLinks {
             display: flex;
