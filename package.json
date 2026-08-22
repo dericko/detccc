@@ -6,6 +6,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "d3-timer": "^3.0.1",
     "gray-matter": "^4.0.3",
     "next": "^14.2.29",
